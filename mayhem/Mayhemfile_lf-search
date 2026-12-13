@@ -1,0 +1,9 @@
+project: savantenvs/proxmark3
+target: lf-search
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lf-search/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_lf_search
+    libfuzzer: true
+    timeout: 10

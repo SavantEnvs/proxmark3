@@ -1,0 +1,9 @@
+project: savantenvs/proxmark3
+target: hf-emrtd-info
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hf-emrtd-info/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_hf_emrtd_info
+    libfuzzer: true
+    timeout: 10

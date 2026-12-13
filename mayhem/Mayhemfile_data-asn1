@@ -1,0 +1,9 @@
+project: savantenvs/proxmark3
+target: data-asn1
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/data-asn1/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_data_asn1
+    libfuzzer: true
+    timeout: 10

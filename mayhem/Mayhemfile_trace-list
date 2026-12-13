@@ -1,0 +1,9 @@
+project: savantenvs/proxmark3
+target: trace-list
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/trace-list/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_trace_list
+    libfuzzer: true
+    timeout: 10

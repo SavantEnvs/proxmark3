@@ -1,0 +1,9 @@
+project: savantenvs/proxmark3
+target: hf-decoders
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hf-decoders/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_hf_decoders
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/proxmark3
+target: hf-mf-view
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hf-mf-view/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_hf_mf_view
+    libfuzzer: true
+    timeout: 10

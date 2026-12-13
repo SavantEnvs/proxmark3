@@ -1,0 +1,9 @@
+project: savantenvs/proxmark3
+target: cli
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cli/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_cli
+    libfuzzer: true
+    timeout: 10
